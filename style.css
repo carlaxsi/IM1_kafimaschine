@@ -58,4 +58,20 @@ main {
     flex: 1;
     min-height: 0;
     overflow: hidden;
-    }
+    position: relative;
+}
+
+#darkmode {
+    position: absolute;
+    bottom: 30px;
+    left: 40px;
+    background-color: #141410;
+    color: #e4a20b;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
