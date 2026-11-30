@@ -1,0 +1,37 @@
+
+body {
+    margin: 0;
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+}
+
+header {
+    background-color: #e4a20b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+
+    a {
+        text-decoration: none;
+    }
+}
+
+nav {
+    display: flex;
+    gap: 60px;
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+    }
+
+}
+
+header a {
+    color: #141410;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Montserrat Underline", sans-serif;
+}
