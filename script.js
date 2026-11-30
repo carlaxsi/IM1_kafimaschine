@@ -5,9 +5,9 @@ button.addEventListener("click", function () {
     document.body.classList.toggle("dark");
 
     if (document.body.classList.contains("dark")) {
-        button.textContent = "☀ hell";
+        button.innerHTML = '<span class="button-text">hell</span><span>☀</span>';
     } else {
-        button.textContent = "☾ dunkel";
+        button.innerHTML = '<span>☾</span><span class="button-text">dunkel</span>';
     }
 
 });

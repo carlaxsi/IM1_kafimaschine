@@ -1,3 +1,18 @@
+:root {
+    --navigation: #e4a20b;
+    --nav-text: #141410;
+    --akzent: #808b62;
+    --button: #141410;
+    --button-text: #e4a20b;
+}
+
+body.dark {
+    --navigation: #141410;
+    --nav-text: #e4a20b;
+    --akzent: #bf5540;
+    --button: #e4a20b;
+    --button-text: #141410;
+}
 
 body {
     margin: 0;
@@ -6,15 +21,18 @@ body {
 }
 
 header {
-    background-color: #e4a20b;
+    background-color: var(--navigation);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 6px 30px;
+    padding: 6px 40px;
+}
 
-    a {
-        text-decoration: none;
-    }
+header a {
+    color: var(--nav-text);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Montserrat Underline", sans-serif;
 }
 
 nav {
@@ -30,10 +48,10 @@ nav {
 }
 
 header a {
-    color: #141410;
+    color: var(--nav-text);
     font-size: 20px;
     font-weight: bold;
-    font-family: "Montserrat Underline", sans-serif;
+    text-decoration: none;
 }
 
 .kafibild {
@@ -65,13 +83,18 @@ main {
     position: absolute;
     bottom: 30px;
     left: 40px;
-    background-color: #141410;
-    color: #e4a20b;
+    background-color: var(--button);
+    color: var(--button-text);
     border: none;
     border-radius: 8px;
     padding: 5px 12px;
+    font-family: 'Montserrat Underline', sans-serif;
     font-size: 20px;
     font-weight: bold;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
 }
 
