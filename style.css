@@ -83,11 +83,13 @@ main {
     position: absolute;
     bottom: 30px;
     left: 40px;
+    height: 32px;
     background-color: var(--button);
     color: var(--button-text);
     border: none;
     border-radius: 8px;
-    padding: 5px 12px;
+    padding: 2px 12px;
+    line-height: 1;
     font-family: 'Montserrat Underline', sans-serif;
     font-size: 20px;
     font-weight: bold;
@@ -98,3 +100,100 @@ main {
     text-decoration: none;
 }
 
+.spirale {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    background-image: url("img/spirale_gruen.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.muehle {
+    left: 36%;
+    top: 43%;
+}
+
+.dampflanze {
+    left: 59%;
+    top: 62%;
+}
+
+.tamper {
+    left: 29%;
+    top: 83%;
+}
+
+body.dark .spirale {
+    background-image: url("img/spirale_rot.svg");
+    background-color: transparent;
+}
+
+.popup {
+    display: none;
+    position: absolute;
+    top: 30%;
+    left: 40%;
+    width: 488px;
+    padding: 24px;
+    border-radius: 20px;
+    background-color: var(--akzent);
+    color: #141410;
+    z-index: 20;
+
+}
+
+.popup h2 {
+    font-family: "Montserrat Underline", sans-serif;
+    font-size: 38px;
+    margin: 0 0 10px 0;
+}
+
+.popup p {
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.schliessen {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background-color: #141410;
+    color: var(--akzent);
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#popup-muehle {
+    top: 25%;
+    left: 36%;
+}
+
+#popup-dampflanze {
+    top: 42%;
+    left: 59%;
+}
+
+#popup-tamper {
+    top: 65%;
+    left: 29%;
+}
