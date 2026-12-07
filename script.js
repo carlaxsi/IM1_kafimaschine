@@ -11,6 +11,7 @@ button.addEventListener("click", function () {
     }
 });
 
+
 const muehle = document.querySelector(".muehle");
 const popupMuehle = document.getElementById("popup-muehle");
 const schliessen = popupMuehle.querySelector(".schliessen");
@@ -22,6 +23,7 @@ muehle.addEventListener("click", function () {
 schliessen.addEventListener("click", function () {
     popupMuehle.style.display = "none";
 });
+
 
 const dampflanze = document.querySelector(".dampflanze");
 const popupDampflanze = document.getElementById("popup-dampflanze");
